@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<Description>Provides InfluxDB reporting capability to App Metrics</Description>
+		<TargetFramework>netstandard2.1</TargetFramework>
+		<PackageTags>appmetrics;reporting;influxdb</PackageTags>    
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\App.Metrics.Formatters.InfluxDB\App.Metrics.Formatters.InfluxDB.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="App.Metrics.Abstractions" />
+	</ItemGroup>
+
+</Project>
